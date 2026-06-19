@@ -3,6 +3,9 @@
 
 **Live Deployment URL:** [https://paravion-sovereign-freeze-mesh-8453684881.asia-southeast1.run.app](https://paravion-sovereign-freeze-mesh-8453684881.asia-southeast1.run.app)
 
+> [!IMPORTANT]
+> **DEMO ONLY DISCLAIMER**: This repository contains an interactive design demonstration prototype and proof-of-concept. It is **not** a fully functional application, product, or utility. All core features (including databases, networks, encryption layers, and bank gateways) are simulated entirely client-side using mock scenarios. It is not connected to any live core banking channels or real-world security infrastructure.
+
 Welcome to the **Paravion Sovereign Freeze Mesh** interactive prototype. This application is a fully realized proof-of-concept demonstrating a synchronized, cross-bank fraud mitigation and coordinated freeze dispatch network. 
 
 Designed for review by Indian Cyber Cell Investigators, NPCI officials, and Reserve Bank of India (RBI) security examiners, this demonstration visualizes a highly secure, privacy-preserving zero-trust dashboard designed to outpace cybercriminals and secure scam outflows before cash-outs can occur.
