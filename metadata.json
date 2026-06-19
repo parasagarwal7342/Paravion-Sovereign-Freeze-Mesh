@@ -1,0 +1,6 @@
+{
+  "name": "Paravion Sovereign Freeze Mesh",
+  "description": "An interactive, zero-trust cybersecurity demonstration mapping cross-bank fraud money trails and executing parallel hold-payment dispatch mandates with dual supervisor auth verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
